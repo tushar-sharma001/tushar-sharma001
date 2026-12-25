@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">Tushar Sharma | AI, analytics and product thinking</title>
+<desc id="desc">BCA student in New Delhi. Experience with 331,436 content items at FlyRank, analytics on 150,000 plus ride records, and an eight-agent AI project.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#132b35"/></linearGradient><linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient></defs>
+<rect width="1200" height="540" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="538" rx="23" fill="none" stroke="#29434c"/>
+<g fill="none" stroke="#2d525c" opacity="0.28"><circle cx="1120" cy="70" r="180"/><circle cx="1120" cy="70" r="230"/><circle cx="1120" cy="70" r="280"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="48" y="44" width="35" height="4" rx="2" fill="#5eead4"/>
+<text x="96" y="52" fill="#9bb5c4" font-size="14" letter-spacing="3">DATA / INTELLIGENCE / PRODUCTS</text>
+<text x="48" y="129" fill="#f1f5f9" font-size="57" font-weight="700" letter-spacing="-2">Tushar Sharma</text>
+<text x="50" y="174" fill="url(#accent)" font-size="25" font-weight="500">AI &amp; Machine Learning · Data &amp; Product Analytics</text>
+<text x="50" y="222" fill="#c4d3de" font-size="20">From raw data to reliable models, useful dashboards,</text>
+<text x="50" y="252" fill="#c4d3de" font-size="20">and AI applications built around real problems.</text>
+<text x="50" y="299" fill="#91a7b8" font-size="16">NEW DELHI, INDIA</text>
+<circle cx="224" cy="293" r="2" fill="#5eead4"/>
+<text x="241" y="299" fill="#91a7b8" font-size="16">BCA 2024–2027 · MSI, GGSIPU</text>
+
+<rect x="48" y="341" width="360" height="134" rx="14" fill="#142631" stroke="#2b424d"/>
+<rect x="68" y="363" width="3" height="28" rx="1" fill="#5eead4"/>
+<text x="84" y="393" fill="#effaf8" font-size="34" font-weight="700">331,436</text>
+<text x="70" y="425" fill="#8dded2" font-size="12" letter-spacing="2">CONTENT ITEMS</text>
+<text x="70" y="451" fill="#9bb0bf" font-size="14">FlyRank internship dataset</text>
+<rect x="420" y="341" width="360" height="134" rx="14" fill="#142631" stroke="#2b424d"/>
+<rect x="440" y="363" width="3" height="28" rx="1" fill="#5eead4"/>
+<text x="456" y="393" fill="#effaf8" font-size="34" font-weight="700">150k+</text>
+<text x="442" y="425" fill="#8dded2" font-size="12" letter-spacing="2">RIDE RECORDS</text>
+<text x="442" y="451" fill="#9bb0bf" font-size="14">Power BI analytics project</text>
+<rect x="792" y="341" width="360" height="134" rx="14" fill="#142631" stroke="#2b424d"/>
+<rect x="812" y="363" width="3" height="28" rx="1" fill="#5eead4"/>
+<text x="828" y="393" fill="#effaf8" font-size="34" font-weight="700">8 agents</text>
+<text x="814" y="425" fill="#8dded2" font-size="12" letter-spacing="2">AI WORKFLOW</text>
+<text x="814" y="451" fill="#9bb0bf" font-size="14">ImpactForge project</text>
+<text x="50" y="513" fill="#7593a5" font-size="12" letter-spacing="1.5">PYTHON + SQL   /   POWER BI   /   MACHINE LEARNING   /   GENERATIVE AI</text></g></svg>

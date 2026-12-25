@@ -1,76 +1,119 @@
-<!--
-  Profile README for github.com/tushar-sharma001/tushar-sharma001
-  Widths 370/490 keep the portrait and info card the same height --
-  re-match these if you ever bump H in scripts/make_info_card.py.
--->
 <div align="center">
 
-<table>
-<tr>
-<td valign="top"><img src="./avi-ascii.svg" width="370" alt="ASCII portrait" /></td>
-<td valign="top"><img src="./info-card.svg" width="490" alt="Experience, stack, highlights" /></td>
-</tr>
-</table>
+<img src="./assets/profile-dashboard.svg" width="100%" alt="Tushar Sharma — AI and machine learning, data and product analytics. New Delhi. BCA at MSI, GGSIPU, 2024–2027." />
 
-## Tushar Sharma
+<br><br>
 
-**Data Science · Machine Learning · Generative AI** — BCA @ GGSIPU
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tushar--sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-sharma-812689316)
-[![GitHub](https://img.shields.io/badge/GitHub-tushar--sharma001-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tushar-sharma001)
-[![Portfolio](https://img.shields.io/badge/Portfolio-g.dev%2Fsharma__ai-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://g.dev/sharma_ai)
-[![Email](https://img.shields.io/badge/Email-sharma.tushar2313-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharma.tushar2313@gmail.com)
-
-<br>
-
-<!-- animated contribution graph, refreshed daily by the workflow -->
-<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph" />
+**[LinkedIn](https://www.linkedin.com/in/tushar-sharma-812689316)** &nbsp; / &nbsp; **[Email](mailto:sharma.tushar2313@gmail.com)** &nbsp; / &nbsp; **[Developer profile](https://g.dev/sharma_ai)** &nbsp; / &nbsp; **[Explore my repositories](https://github.com/tushar-sharma001?tab=repositories)**
 
 </div>
 
 <br>
 
-### 💼 Experience
+## Building at the intersection of AI, data and product
 
-- **AI Intern** · Infosys · *Oct 2025 – Dec 2025* — built ML pipelines on 10k+ records, lifted prediction accuracy 18%
-- **AI & Prompt Engineering Intern** · Edunet Foundation · *Jul – Aug 2025* — 100+ prompts tuned, +25% response relevance
-- **AWS AI & ML Scholar '26** · Amazon Web Services · *Apr – Jun 2026*
-- **McKinsey Forward Alumni** · McKinsey.org · *Apr – Jun 2026*
-- **Campus Mantri → Campus Ambassador** · GeeksforGeeks · *Jan 2026 – Present*
-- **Student Ambassador** · Google Student Ambassadors (India) · *May 2026 – Present*
+I'm **Tushar Sharma**, a BCA student at **Maharaja Surajmal Institute, GGSIPU**, New Delhi, graduating in **2027** with a **9.41/10 CGPA**. I build machine learning systems, analytics dashboards and LLM applications that help people understand data and make decisions.
+
+My experience spans **ML engineering at FlyRank AI**, **forecasting and business dashboards at Xylofy AI**, and **technical research at SevyDevy**. I care about the work behind a convincing result: clean labels, useful baselines, leakage checks and clear communication of limitations.
+
+| Applied AI & ML | Data & business intelligence | Product & growth analytics |
+| :--- | :--- | :--- |
+| Predictive models, RAG, LLM applications and multi-agent workflows | SQL analysis, ETL, Power BI dashboards, forecasting and anomaly detection | Customer segmentation, retention insights, KPI tracking and user behaviour analysis |
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/tushar-sharma001/ImpactForge_AI">ImpactForge AI ↗</a></h3>
+<p>An eight-agent workflow that turns a social problem into a project proposal with research, KPIs, risk analysis and funding recommendations.</p>
+<p><code>Gemini</code> <code>Python</code> <code>Pydantic</code> <code>Streamlit</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/tushar-sharma001/Uber_Data-Analysis">Uber Ride Analytics ↗</a></h3>
+<p>A five-page Power BI project analysing 150,000+ ride records across bookings, revenue, vehicles, customers and locations, with cancellation and retention insights.</p>
+<p><code>Power BI</code> <code>DAX</code> <code>Data Modeling</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/tushar-sharma001/RetailPulse-AI">RetailPulse AI ↗</a></h3>
+<p>Retail decision support combining sales forecasts, anomaly detection, demand segmentation and an interactive executive dashboard.</p>
+<p><code>XGBoost</code> <code>Prophet</code> <code>Scikit-learn</code> <code>Streamlit</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/tushar-sharma001/SmartSpend_AI">SmartSpend AI ↗</a></h3>
+<p>A personal finance app with category budgets, spending trends, unusual-transaction detection and natural-language questions over user-scoped data.</p>
+<p><code>Python</code> <code>Gemini</code> <code>SQLite</code> <code>pytest</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/tushar-sharma001/Medslm">MedSLM ↗</a></h3>
+<p>A medical literature research assistant using retrieval-augmented generation over 20,000+ abstracts, transformer embeddings and FAISS search.</p>
+<p><code>RAG</code> <code>FAISS</code> <code>Llama 3.3</code> <code>Docker</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/tushar-sharma001/CustomerIntel">CustomerIntel ↗</a></h3>
+<p>A modular customer segmentation pipeline using K-Means clustering, classification and model tuning to turn customer data into actionable segments.</p>
+<p><code>Scikit-learn</code> <code>GridSearchCV</code> <code>Streamlit</code> <code>Docker</code></p>
+</td>
+</tr>
+</table>
+
+Also exploring public-data inclusion analytics with **[AadhaarPulse](https://github.com/tushar-sharma001/AadhaarPulse-Inclusion-Intelligence)**.
+
+## Experience & approach
+
+**Machine Learning Engineer Intern · FlyRank AI**  
+July–September 2026
+
+- Prepared and labelled **331,436 content items** using DuckDB and Parquet.
+- Compared a rule baseline, Logistic Regression and Random Forest on a **client-grouped holdout** of 37 training and 10 test clients; Random Forest achieved **0.937 AUC** in that evaluation.
+- Found a labelling bug, rebuilt the target and audited for leakage; documented a model blind spot alongside the results.
+
+**AI & Data Science Intern · Xylofy AI**  
+June–July 2026
+
+- Benchmarked SARIMA, Prophet and XGBoost using MAE, RMSE and MAPE.
+- Built executive Streamlit dashboards, automated recurring reports and added anomaly checks for unusual weekly sales.
+
+**Technical Research Intern · SevyDevy**  
+April–October 2026
+
+- Researched and evaluated technical material for an AI-powered engineering evaluation platform before publication.
+
+## Tools I work with
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages & data | Python, SQL, Pandas, NumPy, Excel, DuckDB, MySQL, SQLite, Parquet |
+| Analytics & reporting | Power BI, DAX, Plotly, Matplotlib, Streamlit, ETL, KPI dashboards |
+| Machine learning | Scikit-learn, XGBoost, Random Forest, K-Means, forecasting, model evaluation |
+| Generative AI | RAG, FAISS, Gemini, Llama, Sentence-Transformers, Google ADK, LangChain, LangGraph |
+| Engineering & cloud | FastAPI, Pydantic, Docker, pytest, Git, GitHub Actions, Vertex AI, AWS S3 |
 
 <details>
-<summary>More roles & open-source contributions</summary>
-<br>
+<summary><strong>Learning, leadership & community</strong></summary>
 
-- **AI & Prompt Engineering Intern** · VaultofCodes · *Jun 2025*
-- **Campus Ambassador** · Unstop · *Nov 2025 – Apr 2026*
-- **Alumni** · Aspire Institute (Cambridge, MA) · *Aug 2025 – Jan 2026*
-- **Campus Partner** · Perplexity · *Sep – Nov 2025*
-- **Event Management & Planning Team Lead** · DevSphereIndia · *Sep – Nov 2025*
-- **Technical Research Contributor** · SevyDevy · *May 2026 – Present*
-- **Open Source Contributor** · SWOC '26 · SSOC '25/'26 · GSSoC '24
+- AWS AI & ML Scholar '26; Stanford Code in Place 2025.
+- Infosys certifications: AI Primer, Principles of Generative AI and Generative Models for Developers.
+- Organised CodeSlayer 2K25, a national-level hackathon at NIT Delhi.
+- Campus ambassador experience with Google, GeeksforGeeks and Unstop.
+- Tech Head, NSS; runner-up at Invictus 2.0.
 
 </details>
 
-### 🚀 Projects
+## On GitHub
 
-**Customer Churn Prediction System**
-Random Forest + Logistic Regression on 7,000+ customer records, 91% classification accuracy, interactive Streamlit dashboard.
-`Python` `Scikit-learn` `Pandas` `Streamlit`
+<img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution activity, refreshed by the repository's scheduled workflow" />
 
-**PolicySense AI — Policy Analysis & Recommendation Engine**
-NLP pipeline summarizing 1,000+ government policy documents with 88% recommendation relevance accuracy.
-`Python` `NLP` `Generative AI` `Scikit-learn`
+<details>
+<summary>Behind the profile · ASCII portrait</summary>
+<br>
+<img src="./avi-ascii.svg" width="360" alt="Animated ASCII portrait of Tushar Sharma" />
+</details>
 
-**AadhaarPulse — District-Level Adoption Intelligence**
-ETL + statistical analysis across 700+ districts and 50,000+ records to surface regional adoption gaps.
-`Python` `Data Analytics` `Streamlit`
+---
 
-### 📜 Certifications
-
-Artificial Intelligence Primer · Principles of Generative AI · Generative Models for Developers *(Infosys)* — Prompt Design in Vertex AI · Build Real-World AI Apps with Gemini & Imagen *(Google Cloud Skill Badges)* — Stanford Code in Place 2025 — AWS AI Practitioner Challenge
-
-### 🛠️ Tech Stack
-
-<p> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/> <br/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <br/> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/> </p>
+Interested in **AI/ML, data analytics and product analytics opportunities**, and collaborations on useful data products. **[Let's connect →](mailto:sharma.tushar2313@gmail.com)**
